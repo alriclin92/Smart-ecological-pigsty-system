@@ -44,7 +44,7 @@ STU7 → 儲氣槽氣量百分比
 
 ---
 
-### 匯入 Flow 步驟（用公共雲端提供的 JSON）
+### 匯入 Flow 步驟（用公共雲端提供的 JSON）這裡不用看
 
 1. 開啟 Node-RED 編輯畫面（`http://<你的 Node-RED IP>:1880`）
 2. 右上角選單 → **Import** → **Clipboard**
@@ -222,5 +222,6 @@ const int   mqttPort   = 1883;
 - 檢查防火牆 / AP 是否擋掉 1883 port
 
 如果繼電器動作反相（上電就吸合）：
+
 
 - 代表是「低電位觸發」模組，邏輯要顛倒（HIGH/LOW 互換）
